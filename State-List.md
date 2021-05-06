@@ -1,8 +1,8 @@
 
-https://cdn-api.co-vin.in/api/v2/admin/location/states
-curl -X GET "https://cdn-api.co-vin.in/api/v2/admin/location/states" -H "accept: application/json" -H "Accept-Language: hi_IN"
+1. https://cdn-api.co-vin.in/api/v2/admin/location/states
+1. curl -X GET "https://cdn-api.co-vin.in/api/v2/admin/location/states" -H "accept: application/json" -H "Accept-Language: hi_IN"
 
-{
+`{
     "states": [
         {
             "state_id": 1,
@@ -154,4 +154,4 @@ curl -X GET "https://cdn-api.co-vin.in/api/v2/admin/location/states" -H "accept:
         }
     ],
     "ttl": 24
-}
+}`
