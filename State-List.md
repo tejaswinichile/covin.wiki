@@ -1,5 +1,6 @@
 
 https://cdn-api.co-vin.in/api/v2/admin/location/states
+curl -X GET "https://cdn-api.co-vin.in/api/v2/admin/location/states" -H "accept: application/json" -H "Accept-Language: hi_IN"
 
 {
     "states": [
